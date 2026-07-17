@@ -1,0 +1,5 @@
+pool_name,current_desktops,peak_concurrent_sessions,average_cpu_percent,average_memory_percent
+Finance-Desktop,120,108,71,76
+Engineering-Desktop,80,78,84,87
+Shared-Task,150,101,52,58
+Contractor-Desktop,45,41,66,69
